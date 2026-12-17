@@ -1,100 +1,72 @@
-<div align="center">
-<h1><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="30" /> Yasamin Amini</h1>
-</div>
-<div align="center">
-<p>&lt;FrontendDeveloper /&gt;</p>
 
-<p>📍 Stockholm &nbsp;&nbsp; | &nbsp;&nbsp; 🎓 Developer </p>
+<div align="center">
+  <h1>👋 Yasamin Amini</h1>
+  <p><code>&lt;FrontendDeveloper /&gt;</code></p>
+  <p>📍 Stockholm, Sweden</p>
+  <p>Frontend Development · IT · Digital Operations</p>
 </div>
-<!-- Main Layout Table: About (Left) & Stack (Right) -->
+
+## ⚡ About Me
+
+I'm currently completing my Frontend Development education, with a background in web development, digital marketing, and retail.
+
+During my internships at Saibon and Nilo Collaborations, I worked with frontend development, bug fixing, responsive design, functional testing, and technical documentation.
+
+I'm particularly interested in building practical digital solutions, improving existing systems, and working with data, e-commerce, and business processes.
+
+**Open to opportunities within:** Web Development, Technical Support, QA, IT, and Digital Operations.
+
+## 🛠 Tech Stack
+
+**Languages & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" height="40" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,sqlite&theme=dark" height="40" />
+
+**Styling & Development Tools**
+
+<img src="https://skillicons.dev/icons?i=tailwind,sass,vite,git,github,vscode&theme=dark" height="40" />
+
+**Design & Prototyping**
+
+<img src="https://skillicons.dev/icons?i=figma,blender&theme=dark" height="40" />
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="50%" valign="top">
 
-<h3>⚡ About Me</h3>
+<h3><a href="https://github.com/yas-amini/projekt-final">🛍️ Wearhaus</a></h3>
 
-I’m a frontend developer student passionate about building modern, user-friendly web applications with React and JavaScript. I combine a strong technical foundation with a focus on UX/UI and understanding real user needs.  
+A responsive full-stack e-commerce application for clothing, combining a product catalog with backend functionality and database integration.
 
-I have experience working with APIs, database integration, and agile workflows, and I enjoy turning designs and ideas into functional, polished products.  
-
-🚀 **Currently:** Deepening my skills in TypeScript to create more robust, maintainable applications.  
-💡 **Looking for:** A LIA internship starting April 2026, where I can contribute to real projects and grow as a developer.
-</br>
+<code>React</code> <code>Vite</code> <code>Node.js</code> <code>Express</code> <code>SQLite</code>
 
 </td>
-<td width="40%" valign="top">
+<td width="50%" valign="top">
 
-<h3>🛠 Tech Stack</h3>
+<h3><a href="https://github.com/yas-amini/felino-website/">🍽️ Felino</a></h3>
 
-<div align="center">
+A web application for managing product listings and user interactions.
 
-<p align="center" style="font-size: 10px; color: #8b949e;"><strong>Core (Languages & Frameworks)</strong></p>
-<img src="https://skillicons.dev/icons?i=js,react,ts,html,threejs&theme=dark" height="35" />
-
-<p align="center" style="font-size: 10px; color: #8b949e;"><strong>Styling & Build</strong></p>
-<img src="https://skillicons.dev/icons?i=css,sass,tailwind,vite&theme=dark" height="35" />
-
-<p align="center" style="font-size: 10px; color: #8b949e;"><strong>Tools & Design</strong></p>
-<img src="https://skillicons.dev/icons?i=git,figma,vscode,blender&theme=dark" height="35" />
-
-</div>
+<code>Node.js</code> <code>Express</code> <code>EJS</code> <code>SQLite</code>
 
 </td>
 </tr>
 </table>
 
-<!-- Featured Projects Section -->
+## 💡 Areas of Interest
 
-<h3>🚀 Featured Projects</h3>
+- Frontend development and accessibility
+- Software testing and troubleshooting
+- E-commerce and digital business systems
+- Data management and automation
+- UX/UI and usability
 
-<table>
-<tr>
-<td width="50%">
-<h4 align="center"><a href="https://github.com/yas-amini/projekt-final">🛍️ Wearhaus</a></h4>
-<p align="center">A responsive, API-driven online clothing store built as a full-stack application</p>
-<p align="center">
-<code>React (Vite)</code> <code>Node.js (Express.js)</code> <code>SQLite</code>
-</p>
-</td>
-<td width="50%">
-<h4 align="center"><a href="https://github.com/yas-amini/felino-website/">🍽️ Felino</a></h4>
-<p align="center">A web-based system designed for comprehensive administration of product listings and user interactions.</p>
-<p align="center">
-<code>Node.js (Express.js)</code> <code>EJS</code> <code>SQLite</code>
-</p>
-</td>
-</tr>
-</table>
+## 📫 Let's Connect
 
-<!-- What I Bring Section -->
-
-<h3>💡 What I Bring</h3>
-
-<table width="100%">
-<tr>
-<td width="33%" align="center">
-<strong>🎯 Attention to Detail</strong><br/>
-<span style="font-size: 13px; color: #8b949e;">Pixel-perfect implementations</span>
-</td>
-<td width="33%" align="center">
-<strong>📚 Quick Learner</strong><br/>
-<span style="font-size: 13px; color: #8b949e;">Passionate about leveling up skills</span>
-</td>
-<td width="33%" align="center">
-<strong>🎨 Design-Minded</strong><br/>
-<span style="font-size: 13px; color: #8b949e;">UX/UI awareness in development</span>
-</td>
-</tr>
-</table>
-
-
-
-<!-- Footer -->
-<div align="center">
-  <h3>Let's Connect!</h3>
-  <p>
-  <a href="https://www.linkedin.com/in/yasaminamini/"><strong>💼 LinkedIn</strong></a>
- &nbsp;&nbsp; | &nbsp;&nbsp; <a href="mailto:yaasamin.amini@gmail.com"><strong>📧 Email Me</strong></a>
-  </p>
-</div>
+[LinkedIn](https://www.linkedin.com/in/yasamin-am/) · [Email](mailto:yaasamin.amini@gmail.com)
